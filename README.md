@@ -38,10 +38,7 @@ Soy **desarrollador de software** desde Venezuela, apasionado por crear solucion
 
 ## Estadísticas de GitHub
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rofoldo5&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rofoldo5&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
-</p>
+
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=rofoldo5&theme=tokyonight&hide_border=true" alt="GitHub streak" />
