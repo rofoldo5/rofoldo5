@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=rofoldo5&label=Visitas%20al%20perfil&color=36BCF7&style=for-the-badge" alt="Profile views" />
+  
   <img src="https://img.shields.io/badge/Ubicaci%C3%B3n-Venezuela-FFD43B?style=for-the-badge&logo=googlemaps&logoColor=black" alt="Ubicación" />
   <img src="https://img.shields.io/badge/Disponible-Freelance-2ea44f?style=for-the-badge&logo=upwork&logoColor=white" alt="Freelance" />
 </p>
