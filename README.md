@@ -18,26 +18,13 @@
 
 ## Sobre mí
 
-```python
-class Rodolfo:
-    def __init__(self):
-        self.rol        = "Desarrollador de software"
-        self.enfoque    = ["Python", "Flutter", "Inteligencia Artificial"]
-        self.ubicacion  = "Venezuela"
-        self.disponible = True  # abierto a proyectos freelance
-
-    def pasiones(self):
-        return [
-            "Crear soluciones tecnológicas innovadoras",
-            "Automatizar procesos y construir apps útiles",
-            "Aprender y compartir conocimiento",
-        ]
-```
+Soy **desarrollador de software** desde Venezuela, apasionado por crear soluciones tecnológicas innovadoras. Trabajo principalmente con **Python**, **Flutter** e **Inteligencia Artificial**, y disfruto convertir ideas en productos funcionales.
 
 - 🔭 Construyendo apps móviles con **Flutter** y APIs con **Python / FastAPI**
 - 🌱 Profundizando en **IA aplicada** y arquitecturas **full-stack**
 - 💬 Pregúntame sobre **Flutter, Python, FastAPI, PostgreSQL o Docker**
-- ⚡ Dato curioso: me gusta convertir ideas en productos funcionales
+- 🤝 Abierto a proyectos **freelance**
+- ⚡ Dato curioso: me gusta automatizar procesos y aprender algo nuevo cada día
 
 ---
 
