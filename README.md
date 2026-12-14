@@ -36,23 +36,6 @@ Soy **desarrollador de software** desde Venezuela, apasionado por crear solucion
 
 ---
 
-## Estadísticas de GitHub
-
-
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rofoldo5&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rofoldo5&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" width="95%" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=rofoldo5&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="Trophies" />
-</p>
-
----
 
 ## Proyectos destacados
 
